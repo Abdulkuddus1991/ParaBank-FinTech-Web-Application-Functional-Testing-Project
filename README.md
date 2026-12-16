@@ -51,10 +51,11 @@ Before writing any test cases, I identified these fundamental business rules tha
 - **Blocked:** 0
 
 ## 🐛 Defects Discovered
-1. **BUG‑001:** Transfer Funds module accepts zero‑amount money transfer, which violates the core transaction amount business rule and should be strictly rejected by the system
+1. **BUG‑001:** Transfer Funds module accepts zero‑amount money transfer, which violates the core transaction amount business rule and should be strictly rejected by the system  
+   **Bug Report:** [Transfer Zero amount Accepted #1](https://github.com/Abdulkuddus1991/ParaBank-FinTech-Web-Application-Functional-Testing-Project/issues/1)
+
 2. **BUG‑002:** Bill payment can be submitted with incomplete payee information, violating the input completion business rule
 
- ## 🐛 Defects Report Link
 
 ## 📂 Project Folder Structure
 ```
