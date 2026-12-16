@@ -48,7 +48,9 @@ Before writing any test cases, I identified these fundamental business rules tha
 - **Executed Test Cases:** 51
 - **Passed:** 49
 - **Failed / Defects Found:** 2
-- **Blocked:** 0
+- **Blocked:**
+
+
 
 ## 🐛 Defects Discovered
 1. **BUG‑001:** Transfer Funds module accepts zero‑amount money transfer, which violates the core transaction amount business rule and should be strictly rejected by the system  
