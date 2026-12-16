@@ -61,11 +61,6 @@ Before writing any test cases, I identified these fundamental business rules tha
 2. **BUG‑002:** Bill payment can be submitted with incomplete payee information, violating the input completion business rule
 
 
-
-# 📁 Project Files
-
-- 📊 [ParaBank App test case (Excel)](https://github.com/Abdulkuddus1991/Functional-Testing-project-SuaceDemo-E-Commerce-Web-Application/blob/main/saucedemo-manual-testing-project.xlsx)
-
  ## 📂 Project Folder Structure 
 ```
 parabank-functional-testing/
