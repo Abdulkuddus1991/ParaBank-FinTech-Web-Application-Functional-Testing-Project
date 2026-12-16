@@ -64,7 +64,7 @@ Before writing any test cases, I identified these fundamental business rules tha
 
 # 📁 Project Files
 
-- 📊 [SauceDemo Manual Test Cases (Excel)](https://github.com/Abdulkuddus1991/Functional-Testing-project-SuaceDemo-E-Commerce-Web-Application/blob/main/saucedemo-manual-testing-project.xlsx)
+- 📊 [ParaBank App test case (Excel)](https://github.com/Abdulkuddus1991/Functional-Testing-project-SuaceDemo-E-Commerce-Web-Application/blob/main/saucedemo-manual-testing-project.xlsx)
 
  ## 📂 Project Folder Structure 
 ```
