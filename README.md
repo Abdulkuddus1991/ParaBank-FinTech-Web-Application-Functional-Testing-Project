@@ -50,6 +50,8 @@ Before writing any test cases, I identified these fundamental business rules tha
 - **Failed / Defects Found:** 2
 - **Blocked:**
 
+## 📝 Test Case Template
+<img width="914" height="363" alt="Screenshot 2026-12-16 160859" src="https://github.com/user-attachments/assets/924c7bca-5dab-4476-b53a-264a6ac504bd" />
 
 
 ## 🐛 Defects Discovered
